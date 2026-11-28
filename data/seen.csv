@@ -7201,3 +7201,6 @@ ashby:redis:99a702ee-a106-4736-bd45-9e51c4f734b0,2026-11-27
 ashby:snowflake:cdab7f79-0a7b-4183-bffc-a0ac0ad59c90,2026-11-27
 greenhouse:gitlab:8961167002,2026-11-27
 greenhouse:rubrik:8365198,2026-11-27
+ashby:cohere:d24de9b2-35b6-456a-843e-a9e01d2facf2,2026-11-28
+ashby:elevenlabs:ec95ed66-4bf5-4821-bc69-96e0b1b54c16,2026-11-28
+greenhouse:gitlab:8963786002,2026-11-28
