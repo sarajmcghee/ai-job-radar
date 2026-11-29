@@ -2,9 +2,9 @@
 
 > Daily snapshot of what AI and tech companies are hiring for in remote roles, built from public job-board APIs. Updated every morning by GitHub Actions.
 
-**2026-11-28** — tracking **2,867 open remote roles** across **88 companies** (799 of them engineering roles). 1,718 postings disclose pay. **3 appeared today.**
+**2026-11-29** — tracking **2,886 open remote roles** across **88 companies** (799 of them engineering roles). 1,726 postings disclose pay. **2 appeared today.**
 
-<sub>Remote-only: 14,754 postings were collected across all locations and 19.4% of them were remote. Set `remote_only` to false in `config/settings.json` to track every location.</sub>
+<sub>Remote-only: 14,782 postings were collected across all locations and 19.5% of them were remote. Set `remote_only` to false in `config/settings.json` to track every location.</sub>
 
 ---
 
@@ -63,18 +63,18 @@ Share of the 799 remote engineering postings that mention each skill.
 
 ## Movers
 
-Change in share of postings since 2026-11-21, in percentage points.
+Change in share of postings since 2026-11-22, in percentage points.
 
 | Rising | Δ pp | | Falling | Δ pp |
 |---|---:|---|---|---:|
-| AI Agents | +0.73 | | SQL | -0.34 |
-| Go | +0.54 | | Data Pipelines | -0.22 |
-| Python | +0.52 | | Kafka | -0.15 |
-| CI/CD | +0.42 | | PyTorch | -0.12 |
-| TypeScript | +0.40 | | Multimodal | -0.09 |
-| Distributed Systems | +0.33 | | TensorFlow | -0.09 |
-| React | +0.29 | | Scala | -0.09 |
-| Terraform | +0.26 | | AI Safety | -0.08 |
+| AI Agents | +0.63 | | SQL | -0.41 |
+| Go | +0.48 | | Data Pipelines | -0.26 |
+| Python | +0.43 | | Kafka | -0.17 |
+| TypeScript | +0.41 | | Machine Learning | -0.13 |
+| CI/CD | +0.37 | | PyTorch | -0.13 |
+| Distributed Systems | +0.27 | | Multimodal | -0.10 |
+| React | +0.26 | | TensorFlow | -0.10 |
+| Terraform | +0.22 | | AI Safety | -0.10 |
 
 ![Skill trends](docs/charts/trends.svg)
 
@@ -84,11 +84,11 @@ Change in share of postings since 2026-11-21, in percentage points.
 
 | Role family | Postings | Share |
 |---|---:|---:|
-| gtm | 1,168 | 40.7% |
-| swe | 434 | 15.1% |
-| other | 426 | 14.9% |
+| gtm | 1,179 | 40.9% |
+| swe | 434 | 15.0% |
+| other | 433 | 15.0% |
 | ops | 259 | 9.0% |
-| product | 215 | 7.5% |
+| product | 216 | 7.5% |
 | infra | 175 | 6.1% |
 | ml-ai | 78 | 2.7% |
 | data | 65 | 2.3% |
@@ -159,4 +159,4 @@ python src/probe_slugs.py candidates.txt > config/companies.json
 - Remote status comes from each board's own field where one exists and from the posted location otherwise. Ashby's `isRemote` is ignored because boards set it true on hybrid onsite roles; its `workplaceType` is used instead.
 
 
-<sub>Generated 2026-11-28T16:38:00+00:00 · 5 board(s) unreachable this run</sub>
+<sub>Generated 2026-11-29T16:44:23+00:00 · 5 board(s) unreachable this run</sub>
