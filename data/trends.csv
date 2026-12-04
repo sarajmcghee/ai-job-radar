@@ -6335,3 +6335,68 @@ date,skill,category,count,share,total_jobs
 2026-12-03,Speech / Audio,mlcore,2,0.0007,2778
 2026-12-03,C++,language,1,0.0004,2778
 2026-12-03,Diffusion Models,llm,1,0.0004,2778
+2026-12-04,Python,language,556,0.1994,2789
+2026-12-04,Observability,practice,525,0.1882,2789
+2026-12-04,AI Agents,llm,470,0.1685,2789
+2026-12-04,Machine Learning,mlcore,442,0.1585,2789
+2026-12-04,AWS,infra,440,0.1578,2789
+2026-12-04,LLMs,llm,380,0.1362,2789
+2026-12-04,SQL,language,358,0.1284,2789
+2026-12-04,Kubernetes,infra,353,0.1266,2789
+2026-12-04,GCP,infra,315,0.1129,2789
+2026-12-04,Distributed Systems,practice,309,0.1108,2789
+2026-12-04,TypeScript,language,283,0.1015,2789
+2026-12-04,Go,language,281,0.1008,2789
+2026-12-04,Azure,infra,260,0.0932,2789
+2026-12-04,Statistics,mlcore,257,0.0921,2789
+2026-12-04,CI/CD,practice,238,0.0853,2789
+2026-12-04,Data Pipelines,data,197,0.0706,2789
+2026-12-04,Snowflake / BigQuery,data,191,0.0685,2789
+2026-12-04,Terraform,infra,181,0.0649,2789
+2026-12-04,Databricks,data,155,0.0556,2789
+2026-12-04,React,framework,137,0.0491,2789
+2026-12-04,Spark,data,123,0.0441,2789
+2026-12-04,Java,language,119,0.0427,2789
+2026-12-04,Linux,infra,117,0.042,2789
+2026-12-04,Evals,llm,113,0.0405,2789
+2026-12-04,Docker,infra,107,0.0384,2789
+2026-12-04,Security,practice,103,0.0369,2789
+2026-12-04,Airflow,data,85,0.0305,2789
+2026-12-04,MCP,llm,84,0.0301,2789
+2026-12-04,AI Safety,llm,79,0.0283,2789
+2026-12-04,dbt,data,74,0.0265,2789
+2026-12-04,Kafka,data,74,0.0265,2789
+2026-12-04,Rust,language,71,0.0255,2789
+2026-12-04,Recommender Systems,mlcore,68,0.0244,2789
+2026-12-04,RAG,llm,58,0.0208,2789
+2026-12-04,MLOps,practice,57,0.0204,2789
+2026-12-04,Prompt Engineering,llm,56,0.0201,2789
+2026-12-04,A/B Testing,practice,47,0.0169,2789
+2026-12-04,LangChain,framework,47,0.0169,2789
+2026-12-04,PyTorch,framework,44,0.0158,2789
+2026-12-04,Fine-tuning,llm,42,0.0151,2789
+2026-12-04,Embeddings,llm,40,0.0143,2789
+2026-12-04,GPU Clusters,infra,39,0.014,2789
+2026-12-04,Multimodal,llm,37,0.0133,2789
+2026-12-04,Scala,language,36,0.0129,2789
+2026-12-04,Deep Learning,mlcore,36,0.0129,2789
+2026-12-04,NLP,mlcore,35,0.0125,2789
+2026-12-04,Transformers,llm,35,0.0125,2789
+2026-12-04,Vector Databases,llm,32,0.0115,2789
+2026-12-04,Computer Vision,mlcore,30,0.0108,2789
+2026-12-04,Ray,framework,27,0.0097,2789
+2026-12-04,Reinforcement Learning,mlcore,26,0.0093,2789
+2026-12-04,TensorFlow,framework,25,0.009,2789
+2026-12-04,Quantization,llm,15,0.0054,2789
+2026-12-04,Inference Optimization,llm,12,0.0043,2789
+2026-12-04,JAX,framework,11,0.0039,2789
+2026-12-04,scikit-learn,framework,11,0.0039,2789
+2026-12-04,CUDA,language,10,0.0036,2789
+2026-12-04,RLHF,llm,8,0.0029,2789
+2026-12-04,Pandas / NumPy,framework,8,0.0029,2789
+2026-12-04,vLLM,framework,7,0.0025,2789
+2026-12-04,Hugging Face,framework,6,0.0022,2789
+2026-12-04,Triton,framework,4,0.0014,2789
+2026-12-04,DeepSpeed / FSDP,framework,3,0.0011,2789
+2026-12-04,C++,language,2,0.0007,2789
+2026-12-04,Speech / Audio,mlcore,2,0.0007,2789
