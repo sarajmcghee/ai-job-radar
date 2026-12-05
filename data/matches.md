@@ -1,106 +1,102 @@
-## 25 new roles worth a look — 2026-12-04
+## 25 new roles worth a look — 2026-12-05
 
-_Scored against 85 postings that appeared today._
+_Scored against 31 postings that appeared today._
 
-**1. [Senior Software Engineer II - Data Infrastructure, Data Governance and Foundations Team](https://instacart.careers/job/?gh_jid=8444149)** — Instacart  
-<sub>Remote · $230,000–$242,500 · infra / senior · score 35</sub>  
-<sub>matches AWS, Data Pipelines, LLMs, Machine Learning, Python, SQL; $230,000-$242,500</sub>
+**1. [Senior Software Engineer I - Data Infrastructure, Data Governance and Foundations Team](https://instacart.careers/job/?gh_jid=8447856)** — Instacart  
+<sub>Remote · $168,000–$177,500 · infra / senior · score 35</sub>  
+<sub>matches AWS, Data Pipelines, LLMs, Machine Learning, Python, SQL; $168,000-$177,500</sub>
 
-**2. [Senior Software Engineer II - Ads Data Solutions Engineering](https://instacart.careers/job/?gh_jid=8444141)** — Instacart  
-<sub>Remote · $196,000–$207,000 · swe / senior · score 32</sub>  
-<sub>matches AWS, CI/CD, Data Pipelines, Python, SQL; $196,000-$207,000</sub>
+**2. [Software Engineer](https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733)** — Coinbase  
+<sub>Remote · $128,775–$151,500 · swe / mid · score 22</sub>  
+<sub>matches LLMs, Prompt Engineering, Python; $128,775-$151,500</sub>
 
-**3. [Software Engineer II - Core Experience, Growth](https://instacart.careers/job/?gh_jid=8443378)** — Instacart  
-<sub>Remote · $145,000–$153,000 · swe / mid · score 31</sub>  
-<sub>matches AI Agents, AWS, Machine Learning, Python, SQL; stretches into Kubernetes, TypeScript; $145,000-$153,000</sub>
+**3. [Senior Staff Data Scientist - Community Engagement (Inference)](https://careers.airbnb.com/positions/8407159?gh_jid=8407159)** — Airbnb  
+<sub>Remote · $232,000–$290,000 · data / staff · score 20</sub>  
+<sub>matches Machine Learning, Python, SQL; $232,000-$290,000</sub>
 
-**4. [Senior Data Scientist, Platform](https://www.coinbase.com/careers/positions/8338184?gh_jid=8338184)** — Coinbase  
-<sub>Remote · $180,370–$212,200 · data / senior · score 29</sub>  
-<sub>matches Data Pipelines, Machine Learning, Python, SQL; $180,370-$212,200</sub>
+**4. [Software Engineer II, - Ads](https://instacart.careers/job/?gh_jid=8435070)** — Instacart  
+<sub>Remote · $145,000–$153,000 · swe / mid · score 19</sub>  
+<sub>matches AWS, Python; $145,000-$153,000</sub>
 
-**5. [Technical Architect](https://jobs.ashbyhq.com/snowflake/a8bca38c-2c6a-4d83-90a3-34d06124d04a)** — Snowflake  
-<sub>Remote · other / mid · score 24</sub>  
-<sub>matches AWS, Data Pipelines, LLMs, Machine Learning, Python, SQL; stretches into MLOps</sub>
+**5. [Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8973337002)** — GitLab  
+<sub>Remote · infra / staff · score 12</sub>  
+<sub>matches AWS, CI/CD; stretches into Kubernetes</sub>
 
-**6. [Associate Forward Deployed Engineer (FDE)](https://databricks.com/company/careers/open-positions/job?gh_jid=8686204002)** — Databricks  
-<sub>Remote · ops / entry · score 24</sub>  
-<sub>matches AWS, CI/CD, Machine Learning, Python; stretches into MLOps, TypeScript</sub>
-
-**7. [Forward Deployed Engineer](https://databricks.com/company/careers/open-positions/job?gh_jid=8934111002)** — Databricks  
-<sub>Remote · ops / mid · score 22</sub>  
-<sub>matches Data Pipelines, Machine Learning, Python, SQL; stretches into TypeScript</sub>
-
-**8. [Senior Software Engineer, Test Infrastructure](https://www.coinbase.com/careers/positions/7964406?gh_jid=7964406)** — Coinbase  
-<sub>Remote · $186,065–$218,900 · infra / senior · score 20</sub>  
-<sub>matches AWS, CI/CD; stretches into Kubernetes; $186,065-$218,900</sub>
-
-**9. [Backend Engineer, Trusted Agentic Development](https://job-boards.greenhouse.io/gitlab/jobs/8935315002)** — GitLab  
-<sub>Remote · swe / mid · score 18</sub>  
-<sub>matches AI Agents, Python; stretches into Kubernetes</sub>
-
-**10. [Software Engineer, Observability - Logging (Japan, Singapore)](https://jobs.ashbyhq.com/supabase/58bdebab-b544-41df-8c25-de6c7ba60723)** — Supabase  
-<sub>Remote · swe / mid · score 18</sub>  
-<sub>matches AWS, SQL; stretches into Kubernetes</sub>
-
-**11. [Cyber Defense & Response Engineer](https://www.coinbase.com/careers/positions/8439388?gh_jid=8439388)** — Coinbase  
-<sub>Remote · $144,500–$170,000 · other / mid · score 16</sub>  
-<sub>matches AI Agents, AWS, LLMs; $144,500-$170,000</sub>
-
-**12. [Software Engineer, Build Performance](https://jobs.ashbyhq.com/render/73de6dd2-1c55-4061-ae71-275e6dead00d)** — Render  
-<sub>Remote · $173,000–$250,000 · swe / mid · score 16</sub>  
-<sub>stretches into Kubernetes, TypeScript; $173,000-$250,000</sub>
-
-**13. [Senior Privacy Engineer, Compliance Engineering](https://job-boards.greenhouse.io/reddit/jobs/8439166)** — Reddit  
-<sub>Remote · $190,800–$267,100 · other / senior · score 14</sub>  
-<sub>matches AWS, Python; stretches into Kubernetes; $190,800-$267,100</sub>
-
-**14. [Software Engineer](https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792)** — Coinbase  
-<sub>Remote · swe / mid · score 14</sub>  
-<sub>matches Python</sub>
-
-**15. [Senior Staff Forward Deployed Engineer](https://www.fivetran.com/careers/job?gh_jid=8222366003)** — Fivetran  
-<sub>Remote · $207,073–$258,841 · other / staff · score 14</sub>  
-<sub>matches Data Pipelines, LLMs, SQL; $207,073-$258,841</sub>
-
-**16. [Data Science Manager II, Content](https://www.pinterestcareers.com/jobs/?gh_jid=8414600)** — Pinterest  
-<sub>Remote · $164,695–$339,078 · other / mid · score 14</sub>  
-<sub>matches Python; $164,695-$339,078</sub>
-
-**17. [Data Science Manager II, Search Quality & Intelligence](https://www.pinterestcareers.com/jobs/?gh_jid=8384746)** — Pinterest  
-<sub>Remote · $164,695–$339,078 · other / mid · score 14</sub>  
-<sub>matches Machine Learning; $164,695-$339,078</sub>
-
-**18. [Senior Solution Engineer - Expansion](https://jobs.ashbyhq.com/snowflake/ba7976e5-7317-46c3-9622-eb4b26d836d0)** — Snowflake  
-<sub>Remote · other / senior · score 14</sub>  
-<sub>matches Machine Learning, Python, SQL</sub>
-
-**19. [Senior Solution Engineer - Majors](https://jobs.ashbyhq.com/snowflake/f5253681-a0c5-4551-8b28-bbf8deae8baa)** — Snowflake  
-<sub>Remote · other / senior · score 14</sub>  
-<sub>matches Machine Learning, Python, SQL</sub>
-
-**20. [Sr. Technical Program Manager](https://job-boards.greenhouse.io/chainguard/jobs/4730756006)** — Chainguard  
-<sub>Remote · $169,000–$198,500 · product / senior · score 13</sub>  
-<sub>matches AI Agents, CI/CD; $169,000-$198,500</sub>
-
-**21. [Professional Services Consultant](https://cribl.io/job-detail/?gh_jid=6275721004)** — Cribl  
-<sub>Remote · $135,400–$180,000 · other / mid · score 13</sub>  
-<sub>matches AWS; stretches into Kubernetes, TypeScript; $135,400-$180,000</sub>
-
-**22. [Marketing Operations Manager](https://jobs.ashbyhq.com/skydio/717e62ff-9a71-4b4e-9c25-1b23450382d4)** — Skydio  
-<sub>Remote · $145,000–$175,000 · gtm / mid · score 13</sub>  
-<sub>matches LLMs, SQL; $145,000-$175,000</sub>
-
-**23. [Detection & Response Lead](https://jobs.ashbyhq.com/supabase/b6a9e6ac-ec33-4cc6-9942-14626b80e0a2)** — Supabase  
-<sub>Remote · other / mid · score 12</sub>  
-<sub>matches AWS, Data Pipelines; stretches into Kubernetes</sub>
-
-**24. [Senior Sales Engineer - SoCal](https://careers.datadoghq.com/detail/8417709/?gh_jid=8417709)** — Datadog  
+**6. [Senior Sales Engineer - Key Accounts](https://careers.datadoghq.com/detail/8443242/?gh_jid=8443242)** — Datadog  
 <sub>Remote · $149,000–$198,000 · gtm / senior · score 12</sub>  
 <sub>matches AWS; stretches into Kubernetes; $149,000-$198,000</sub>
 
-**25. [Deal Desk Manager](https://jobs.ashbyhq.com/Abridge/3bcf99c2-2196-43e4-a596-15305b34ef0b)** — Abridge  
-<sub>Remote · $143,650–$194,040 · other / mid · score 10</sub>  
-<sub>matches LLMs; $143,650-$194,040</sub>
+**7. [Account Executive, Acquisition CALA Region](https://jobs.ashbyhq.com/snowflake/e649bc05-6cbb-43d8-af72-443b59bcecb8)** — Snowflake  
+<sub>Remote · gtm / mid · score 11</sub>  
+<sub>matches Data Pipelines, SQL</sub>
+
+**8. [Content Strategy Leader](https://job-boards.greenhouse.io/gusto/jobs/8435397)** — Gusto  
+<sub>Remote · $211,000–$249,000 · gtm / mid · score 10</sub>  
+<sub>matches AI Agents; $211,000-$249,000</sub>
+
+**9. [Sr. MarTech Platform Strategist, Integrated Programs](https://instacart.careers/job/?gh_jid=8448620)** — Instacart  
+<sub>Remote · $185,000–$195,000 · gtm / senior · score 10</sub>  
+<sub>matches Data Pipelines; $185,000-$195,000</sub>
+
+**10. [Sr. MarTech Platform Strategist, Integrated Programs](https://instacart.careers/job/?gh_jid=8448622)** — Instacart  
+<sub>Remote · $142,000–$150,000 · gtm / senior · score 10</sub>  
+<sub>matches Data Pipelines; $142,000-$150,000</sub>
+
+**11. [Senior Staff SRE, Architecture Engineering: Hosted Runners](https://job-boards.greenhouse.io/gitlab/jobs/8973240002)** — GitLab  
+<sub>Remote · infra / staff · score 10</sub>  
+<sub>matches CI/CD; stretches into Kubernetes</sub>
+
+**12. [Senior Staff SRE, Architecture Engineering: Hosted Runners](https://job-boards.greenhouse.io/gitlab/jobs/8973239002)** — GitLab  
+<sub>Remote · infra / staff · score 10</sub>  
+<sub>matches CI/CD; stretches into Kubernetes</sub>
+
+**13. [Product Lead, Authorization Boost](https://stripe.com/jobs/search?gh_jid=8447249)** — Stripe  
+<sub>Remote · product / mid · score 8</sub>  
+<sub>matches Machine Learning</sub>
+
+**14. [Enterprise Account Executive](https://www.asana.com/jobs/apply/8418174?gh_jid=8418174)** — Asana  
+<sub>Remote · $290,000–$330,000 · gtm / mid · score 7</sub>  
+<sub>$290,000-$330,000</sub>
+
+**15. [Senior Analyst, Product & Technology](https://jobs.ashbyhq.com/cohere/cf424011-c37e-4477-b19c-65dcfb416054)** — Cohere  
+<sub>Remote · $95,000–$145,000 · ops / senior · score 7</sub>  
+<sub>$95,000-$145,000</sub>
+
+**16. [Counsel, Institutional](https://www.coinbase.com/careers/positions/8432022?gh_jid=8432022)** — Coinbase  
+<sub>Remote · $205,485–$216,300 · ops / mid · score 7</sub>  
+<sub>$205,485-$216,300</sub>
+
+**17. [Retail Partner Lead](https://instacart.careers/job/?gh_jid=8448090)** — Instacart  
+<sub>Remote · $135,000–$142,500 · gtm / mid · score 7</sub>  
+<sub>$135,000-$142,500</sub>
+
+**18. [Retail Partner Lead](https://instacart.careers/job/?gh_jid=8448088)** — Instacart  
+<sub>Remote · $135,000–$142,500 · gtm / mid · score 7</sub>  
+<sub>$135,000-$142,500</sub>
+
+**19. [Compliance Lead](https://www.pinterestcareers.com/jobs/?gh_jid=8414366)** — Pinterest  
+<sub>Remote · $120,321–$247,718 · ops / mid · score 7</sub>  
+<sub>$120,321-$247,718</sub>
+
+**20. [Senior Field & Event Marketing Manager](https://jobs.ashbyhq.com/replit/673adeda-0d98-47a2-b737-071b2382d86b)** — Replit  
+<sub>Remote · $150,000–$180,000 · gtm / senior · score 7</sub>  
+<sub>$150,000-$180,000</sub>
+
+**21. [Account Executive Transformation Specialist, GSO Product Enablement](https://www.rubrik.com/company/careers/departments/job.8355536?gh_jid=8355536)** — Rubrik  
+<sub>Remote · $220,000–$240,000 · gtm / mid · score 7</sub>  
+<sub>$220,000-$240,000</sub>
+
+**22. [Leader, Customer Success](https://jobs.ashbyhq.com/benchling/7aeb159b-7f64-4edc-8f72-f32aaa139d10)** — Benchling  
+<sub>Remote · gtm / mid · score 5</sub>  
+
+**23. [People Technology Analyst | Germany | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6280935004)** — Grafana Labs  
+<sub>Remote · other / mid · score 5</sub>  
+
+**24. [People Technology Analyst | Ireland| Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6280754004)** — Grafana Labs  
+<sub>Remote · other / mid · score 5</sub>  
+
+**25. [People Technology Analyst | Spain | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6280757004)** — Grafana Labs  
+<sub>Remote · other / mid · score 5</sub>  
 
 ---
 <sub>Ranked by overlap with `config/profile.json`. Edit that file to change what surfaces here.</sub>
