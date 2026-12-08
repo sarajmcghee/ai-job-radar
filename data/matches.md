@@ -1,84 +1,104 @@
-## 20 new roles worth a look — 2026-12-07
+## 25 new roles worth a look — 2026-12-08
 
-_Scored against 25 postings that appeared today._
+_Scored against 53 postings that appeared today._
 
-**1. [Senior Product Security Engineer](https://job-boards.greenhouse.io/reddit/jobs/8445428)** — Reddit  
-<sub>Remote · $190,800–$267,100 · infra / senior · score 25</sub>  
-<sub>matches AI Agents, CI/CD, LLMs, Python; $190,800-$267,100</sub>
+**1. [Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team](https://instacart.careers/job/?gh_jid=8458414)** — Instacart  
+<sub>Remote · $196,000–$207,000 · infra / mid · score 32</sub>  
+<sub>matches AWS, Data Pipelines, LLMs, Machine Learning, Python; $196,000-$207,000</sub>
 
-**2. [Senior Software Engineer - Platform InfraSec | Canada | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6281744004)** — Grafana Labs  
-<sub>Remote · swe / senior · score 22</sub>  
-<sub>matches AWS, LLMs, Python; stretches into Kubernetes</sub>
+**2. [Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team](https://instacart.careers/job/?gh_jid=8458413)** — Instacart  
+<sub>Remote · $230,000–$242,500 · infra / mid · score 32</sub>  
+<sub>matches AWS, Data Pipelines, LLMs, Machine Learning, Python; $230,000-$242,500</sub>
 
-**3. [Senior Software Engineer - Platform InfraSec | US | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6281742004)** — Grafana Labs  
-<sub>Remote · swe / senior · score 22</sub>  
-<sub>matches AWS, LLMs, Python; stretches into Kubernetes</sub>
+**3. [Sr. Software Engineer, Big Data, tvScientific](https://www.pinterestcareers.com/jobs/?gh_jid=8402429)** — Pinterest  
+<sub>Remote · $183,040–$320,320 · swe / senior · score 29</sub>  
+<sub>matches AWS, Data Pipelines, Machine Learning, SQL; $183,040-$320,320</sub>
 
-**4. [Senior Solution Engineer](https://jobs.ashbyhq.com/snowflake/26774219-9310-4b03-92c2-73d426c3588d)** — Snowflake  
-<sub>Remote · $165,000–$216,562 · other / senior · score 19</sub>  
-<sub>matches Data Pipelines, Machine Learning, Python, SQL; $165,000-$216,562</sub>
+**4. [Applied AI Architect, Public Sector (GovTech)](https://job-boards.greenhouse.io/anthropic/jobs/5460211008)** — Anthropic  
+<sub>Remote · $275,000–$315,000 · ml-ai / mid · score 28</sub>  
+<sub>matches LLMs, Machine Learning, Python; stretches into Evals; $275,000-$315,000</sub>
 
-**5. [AI Incubation & Platform Specialist](https://jobs.ashbyhq.com/snowflake/2c400fc5-2a0b-44ae-a6ab-501bb942f50f)** — Snowflake  
-<sub>Remote · $180,000–$236,250 · ml-ai / mid · score 18</sub>  
-<sub>matches Machine Learning; stretches into MLOps; $180,000-$236,250</sub>
+**5. [Applied AI Architect, Public Sector (State & Local Government)](https://job-boards.greenhouse.io/anthropic/jobs/5455618008)** — Anthropic  
+<sub>Remote · $275,000–$315,000 · ml-ai / mid · score 28</sub>  
+<sub>matches LLMs, Machine Learning, Python; stretches into Evals; $275,000-$315,000</sub>
 
-**6. [Partner Operations & Experience Lead - AI](https://www.samsara.com/company/careers/roles/8456509?gh_jid=8456509)** — Samsara  
-<sub>Remote · ops / mid · score 14</sub>  
-<sub>matches AI Agents, LLMs, SQL</sub>
+**6. [Structural Engineer, Data Center Infrastructure](https://job-boards.greenhouse.io/anthropic/jobs/5499889008)** — Anthropic  
+<sub>Remote · $320,000–$405,000 · infra / mid · score 20</sub>  
+<sub>matches AWS; $320,000-$405,000</sub>
 
-**7. [Senior Solutions Engineer, Acquisition | West Coast | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6239641004)** — Grafana Labs  
-<sub>Remote · $204,000–$254,000 · gtm / senior · score 11</sub>  
-<sub>$204,000-$254,000</sub>
+**7. [2026 Data Center OpenHouse, Eastland, Texas](https://jobs.ashbyhq.com/openai/c3c752e9-e996-40b0-b0d3-be58aa209d26)** — OpenAI  
+<sub>Remote · $125,000–$400,000 · other / mid · score 17</sub>  
+<sub>matches LLMs, Machine Learning; $125,000-$400,000</sub>
 
-**8. [Geotechnical Engineer, Data Center Development](https://jobs.ashbyhq.com/openai/a10e9a97-90e5-4dc0-8c0e-17e1cfbeb6f9)** — OpenAI  
-<sub>Remote · $257,000–$285,000 · other / mid · score 11</sub>  
-<sub>$257,000-$285,000</sub>
+**8. [Staff Security Engineer, IAM](https://job-boards.greenhouse.io/gitlab/jobs/8970034002)** — GitLab  
+<sub>Remote · $168,000–$238,000 · infra / staff · score 16</sub>  
+<sub>matches AI Agents, AWS, Python; $168,000-$238,000</sub>
 
-**9. [Account Executive, Colombia](https://jobs.ashbyhq.com/snowflake/98f2f7e1-47fc-4146-9f72-88d68d7e2c0f)** — Snowflake  
-<sub>Remote · gtm / mid · score 11</sub>  
-<sub>matches Data Pipelines, SQL</sub>
+**9. [Senior Solution Engineer, SLED](https://jobs.ashbyhq.com/snowflake/e0ffd65a-3914-47a3-b65b-1e0dcf57e304)** — Snowflake  
+<sub>Remote · $165,000–$216,562 · other / senior · score 16</sub>  
+<sub>matches Data Pipelines, Python, SQL; $165,000-$216,562</sub>
 
-**10. [Knowledge Engineer, Customer Education](https://jobs.ashbyhq.com/vanta/9e485a44-b0f8-4733-ab9a-1fc46a58c90e)** — Vanta  
-<sub>Remote · $127,000–$149,000 · gtm / mid · score 10</sub>  
-<sub>matches AI Agents; $127,000-$149,000</sub>
+**10. [Customer Success Escalation Manager](https://sambanova.ai/sambanova-available-positions/?gh_jid=6282586004)** — SambaNova  
+<sub>Remote · $148,500–$181,500 · gtm / mid · score 14</sub>  
+<sub>matches LLMs, Machine Learning; stretches into MLOps; $148,500-$181,500</sub>
 
-**11. [Incident & Escalation Lead- Enterprise Customers](https://job-boards.greenhouse.io/gitlab/jobs/8968064002)** — GitLab  
-<sub>Remote · other / mid · score 8</sub>  
+**11. [Ecosystem Partnership Manager](https://sambanova.ai/sambanova-available-positions/?gh_jid=6282590004)** — SambaNova  
+<sub>Remote · $163,000–$200,000 · gtm / mid · score 14</sub>  
+<sub>matches LLMs, Machine Learning; stretches into MLOps; $163,000-$200,000</sub>
+
+**12. [Sales & Use Tax Lead, Infrastructure](https://job-boards.greenhouse.io/anthropic/jobs/5503134008)** — Anthropic  
+<sub>Remote · $235,000–$310,000 · infra / mid · score 13</sub>  
+<sub>$235,000-$310,000</sub>
+
+**13. [Senior Android Engineer, Android Platform](https://job-boards.greenhouse.io/reddit/jobs/8318903)** — Reddit  
+<sub>Remote · $190,800–$267,100 · swe / senior · score 13</sub>  
+<sub>$190,800-$267,100</sub>
+
+**14. [Software Engineer](https://www.coinbase.com/careers/positions/8457950?gh_jid=8457950)** — Coinbase  
+<sub>Remote · swe / mid · score 11</sub>  
+
+**15. [Global Partner Lead](https://jobs.ashbyhq.com/benchling/f337aee2-12a5-49f6-bc48-8aef1acace51)** — Benchling  
+<sub>Remote · $170,000–$255,000 · gtm / mid · score 10</sub>  
+<sub>matches LLMs; $170,000-$255,000</sub>
+
+**16. [Senior Product Designer - Invoicing](https://job-boards.greenhouse.io/mercury/jobs/6283895004)** — Mercury  
+<sub>Remote · $189,000–$236,200 · product / senior · score 10</sub>  
+<sub>matches AI Agents; $189,000-$236,200</sub>
+
+**17. [Enterprise Sales Engineer - DACH](https://job-boards.greenhouse.io/chainguard/jobs/4733720006)** — Chainguard  
+<sub>Remote · gtm / mid · score 10</sub>  
+<sub>matches AWS; stretches into Kubernetes</sub>
+
+**18. [Senior Sales Engineer - Majors](https://careers.datadoghq.com/detail/8433689/?gh_jid=8433689)** — Datadog  
+<sub>Remote · gtm / senior · score 10</sub>  
+<sub>matches AWS; stretches into Kubernetes</sub>
+
+**19. [Data Center Mechanical Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5447795008)** — Anthropic  
+<sub>Remote · other / mid · score 9</sub>  
+
+**20. [Enterprise Business Development Representative, West](https://job-boards.greenhouse.io/chainguard/jobs/4727776006)** — Chainguard  
+<sub>Remote · gtm / mid · score 8</sub>  
 <sub>matches CI/CD</sub>
 
-**12. [Growth Marketer](https://jobs.ashbyhq.com/PostHog/d7d97802-bff0-4b4a-afb2-186f719bc7df)** — PostHog  
+**21. [Enterprise Sales Engineer - Benelux](https://careers.datadoghq.com/detail/8443478/?gh_jid=8443478)** — Datadog  
 <sub>Remote · gtm / mid · score 8</sub>  
-<sub>matches LLMs</sub>
+<sub>matches Python</sub>
 
-**13. [HR Business Partner](https://jobs.ashbyhq.com/cohere/bd998a07-8e85-47c3-a8b5-b889f4a31b86)** — Cohere  
-<sub>Remote · $105,000–$150,000 · ops / mid · score 7</sub>  
-<sub>$105,000-$150,000</sub>
+**22. [Solutions Architect - ISR](https://job-boards.greenhouse.io/gitlab/jobs/8972513002)** — GitLab  
+<sub>Remote · gtm / mid · score 8</sub>  
+<sub>matches CI/CD</sub>
 
-**14. [Complaints Analyst III](https://www.coinbase.com/careers/positions/8445083?gh_jid=8445083)** — Coinbase  
-<sub>Remote · $86,165–$90,700 · other / mid · score 7</sub>  
-<sub>$86,165-$90,700</sub>
+**23. [Solutions Architect - NL](https://job-boards.greenhouse.io/gitlab/jobs/8972492002)** — GitLab  
+<sub>Remote · gtm / mid · score 8</sub>  
+<sub>matches CI/CD</sub>
 
-**15. [Strategic Enterprise Account Executive](https://databricks.com/company/careers/open-positions/job?gh_jid=8956726002)** — Databricks  
-<sub>Remote · $311,600–$428,450 · gtm / mid · score 7</sub>  
-<sub>$311,600-$428,450</sub>
+**24. [Deal Pricing Lead](https://stripe.com/jobs/search?gh_jid=8397983)** — Stripe  
+<sub>Remote · other / mid · score 8</sub>  
+<sub>matches SQL</sub>
 
-**16. [Controls Engineer, Power Generation & Microgrid](https://jobs.ashbyhq.com/openai/13aea5c2-b971-48a7-8e8a-c105afd6c2ef)** — OpenAI  
-<sub>Remote · $257,000–$285,000 · other / mid · score 7</sub>  
-<sub>$257,000-$285,000</sub>
-
-**17. [Recruiting Coordinator [contract]](https://job-boards.greenhouse.io/anthropic/jobs/5041174008)** — Anthropic  
-<sub>Remote · gtm / mid · score 5</sub>  
-
-**18. [Senior Product Manager](https://www.coinbase.com/careers/positions/8437953?gh_jid=8437953)** — Coinbase  
-<sub>Remote · product / senior · score 5</sub>  
-
-**19. [VP, AI Factory Construction](https://jobs.ashbyhq.com/Lambda/10753395-8e62-4a5b-9f64-21e2dbfb0834)** — Lambda  
-<sub>Remote · $400,000–$500,000 · other / leadership · score 1</sub>  
-<sub>$400,000-$500,000</sub>
-
-**20. [VP Federal Strategy & Partnership](https://jobs.ashbyhq.com/replit/b29a67f9-3c02-4bea-9658-4cd429715e08)** — Replit  
-<sub>Remote · $240,000–$330,000 · gtm / leadership · score 1</sub>  
-<sub>$240,000-$330,000</sub>
+**25. [Security Technology Consultant](https://job-boards.greenhouse.io/anthropic/jobs/5501601008)** — Anthropic  
+<sub>Remote · $245,000–$305,000 · other / mid · score 7</sub>  
+<sub>$245,000-$305,000</sub>
 
 ---
 <sub>Ranked by overlap with `config/profile.json`. Edit that file to change what surfaces here.</sub>
