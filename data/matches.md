@@ -1,84 +1,103 @@
-## 20 new roles worth a look — 2026-12-17
+## 25 new roles worth a look — 2026-12-18
 
-_Scored against 26 postings that appeared today._
+_Scored against 45 postings that appeared today._
 
-**1. [Senior Backend Engineer (Python), AI Platform: AI Model Services](https://job-boards.greenhouse.io/gitlab/jobs/8988355002)** — GitLab  
-<sub>Remote · swe / senior · score 23</sub>  
-<sub>matches AWS, LLMs, Python; stretches into Evals, Kubernetes</sub>
+**1. [Intermediate Backend Engineer (Python), AI Platform: Evaluations](https://job-boards.greenhouse.io/gitlab/jobs/8973357002)** — GitLab  
+<sub>Remote · $115,200–$194,400 · swe / mid · score 31</sub>  
+<sub>matches AI Agents, AWS, Data Pipelines, LLMs, Python; stretches into Evals, Kubernetes; $115,200-$194,400</sub>
 
-**2. [Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Canada | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6296986004)** — Grafana Labs  
-<sub>Remote · ml-ai / staff · score 22</sub>  
-<sub>matches AI Agents, LLMs, Machine Learning, Python; stretches into PyTorch</sub>
+**2. [Software Engineer, Trust & Safety](https://job-boards.greenhouse.io/vercel/jobs/5788954004)** — Vercel  
+<sub>Remote · $208,000–$312,000 · swe / mid · score 28</sub>  
+<sub>matches AWS, LLMs, Prompt Engineering, Python; stretches into Evals, TypeScript; $208,000-$312,000</sub>
 
-**3. [Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6296988004)** — Grafana Labs  
-<sub>Remote · ml-ai / staff · score 22</sub>  
-<sub>matches AI Agents, LLMs, Machine Learning, Python; stretches into PyTorch</sub>
+**3. [Staff Backend Engineer (Python), AI Platform: Evaluations](https://job-boards.greenhouse.io/gitlab/jobs/8980011002)** — GitLab  
+<sub>Remote · $152,800–$259,200 · swe / staff · score 25</sub>  
+<sub>matches AI Agents, AWS, LLMs, Machine Learning, Python; stretches into Evals, Kubernetes; $152,800-$259,200</sub>
 
-**4. [Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Ireland | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6296989004)** — Grafana Labs  
-<sub>Remote · ml-ai / staff · score 22</sub>  
-<sub>matches AI Agents, LLMs, Machine Learning, Python; stretches into PyTorch</sub>
+**4. [Senior Applied Scientist](https://www.samsara.com/company/careers/roles/8430045?gh_jid=8430045)** — Samsara  
+<sub>Remote · $143,990–$242,000 · ml-ai / senior · score 20</sub>  
+<sub>matches Machine Learning; $143,990-$242,000</sub>
 
-**5. [Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Spain | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6296990004)** — Grafana Labs  
-<sub>Remote · ml-ai / staff · score 22</sub>  
-<sub>matches AI Agents, LLMs, Machine Learning, Python; stretches into PyTorch</sub>
+**5. [Senior Applied Scientist](https://www.samsara.com/company/careers/roles/8498750?gh_jid=8498750)** — Samsara  
+<sub>Remote · $138,550–$179,300 · ml-ai / senior · score 20</sub>  
+<sub>matches Machine Learning; $138,550-$179,300</sub>
 
-**6. [Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Sweden | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6296987004)** — Grafana Labs  
-<sub>Remote · ml-ai / staff · score 22</sub>  
-<sub>matches AI Agents, LLMs, Machine Learning, Python; stretches into PyTorch</sub>
+**6. [Lead, Competitive Intelligence Specialist](https://www.fivetran.com/careers/job?gh_jid=8238195003)** — Fivetran  
+<sub>Remote · gtm / mid · score 17</sub>  
+<sub>matches AWS, Data Pipelines, Python, SQL</sub>
 
-**7. [Staff Machine Learning Engineer - AI Models, Grafana AI/ML | UK | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6296991004)** — Grafana Labs  
-<sub>Remote · ml-ai / staff · score 22</sub>  
-<sub>matches AI Agents, LLMs, Machine Learning, Python; stretches into PyTorch</sub>
+**7. [OT Security Engineer, Physical Security and Building Systems](https://job-boards.greenhouse.io/anthropic/jobs/5513121008)** — Anthropic  
+<sub>Remote · $320,000–$405,000 · infra / mid · score 16</sub>  
+<sub>matches AI Agents; $320,000-$405,000</sub>
 
-**8. [Staff Machine Learning Engineer - AI Models, Grafana AI/ML | USA | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6296985004)** — Grafana Labs  
-<sub>Remote · ml-ai / staff · score 22</sub>  
-<sub>matches AI Agents, LLMs, Machine Learning, Python; stretches into PyTorch</sub>
+**8. [Senior Product Manager - Order Quality](https://instacart.careers/job/?gh_jid=8499296)** — Instacart  
+<sub>Remote · $194,000–$204,500 · product / senior · score 13</sub>  
+<sub>matches Machine Learning, SQL; $194,000-$204,500</sub>
 
-**9. [Senior SRE, AI Platform](https://job-boards.greenhouse.io/gitlab/jobs/8982704002)** — GitLab  
-<sub>Remote · infra / senior · score 22</sub>  
-<sub>matches AWS, LLMs, Python; stretches into Kubernetes</sub>
+**9. [Senior Product Manager - Order Quality](https://instacart.careers/job/?gh_jid=8499294)** — Instacart  
+<sub>Remote · $221,000–$233,000 · product / senior · score 13</sub>  
+<sub>matches Machine Learning, SQL; $221,000-$233,000</sub>
 
-**10. [Legal AI Extern, Spring 2027](https://www.rubrik.com/company/careers/departments/job.8473767?gh_jid=8473767)** — Rubrik  
-<sub>Remote · ops / mid · score 17</sub>  
-<sub>matches AI Agents, LLMs, Machine Learning, RAG</sub>
+**10. [Majors Account Executive, DACH](https://job-boards.greenhouse.io/vercel/jobs/5848322004)** — Vercel  
+<sub>Remote · gtm / mid · score 11</sub>  
+<sub>matches AWS, Machine Learning</sub>
 
-**11. [Forward Deployed Engineer - Product Infra](https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8)** — Cohere  
-<sub>Remote · other / mid · score 16</sub>  
-<sub>matches AWS, Python; stretches into Kubernetes</sub>
+**11. [Solutions Architect - PubSec](https://job-boards.greenhouse.io/gitlab/jobs/8988862002)** — GitLab  
+<sub>Remote · $113,400–$191,700 · gtm / mid · score 10</sub>  
+<sub>matches CI/CD; $113,400-$191,700</sub>
 
-**12. [Senior Engineering Manager - Reliability](https://job-boards.greenhouse.io/mercury/jobs/6297109004)** — Mercury  
-<sub>Remote · $239,000–$298,800 · infra / senior · score 14</sub>  
-<sub>stretches into TypeScript; $239,000-$298,800</sub>
+**12. [Enterprise Account Executive - Benelux](https://job-boards.greenhouse.io/chainguard/jobs/4709480006)** — Chainguard  
+<sub>Remote · gtm / mid · score 10</sub>  
+<sub>matches AWS; stretches into Kubernetes</sub>
 
-**13. [Developer Experience Program Manager](https://www.fivetran.com/careers/job?gh_jid=8223785003)** — Fivetran  
-<sub>Remote · swe / mid · score 14</sub>  
-<sub>matches SQL</sub>
+**13. [Enterprise Sales Engineer](https://job-boards.greenhouse.io/chainguard/jobs/4736445006)** — Chainguard  
+<sub>Remote · gtm / mid · score 10</sub>  
+<sub>matches AWS; stretches into Kubernetes</sub>
 
-**14. [Senior Staff Software Engineer, Perception Sensors](https://www.agilityrobotics.com/about/job-post?gh_jid=6236599004)** — Agility Robotics  
-<sub>Remote · $218,000–$340,000 · swe / staff · score 13</sub>  
-<sub>matches CI/CD, Python; $218,000-$340,000</sub>
+**14. [Enterprise Sales Engineer - Central](https://job-boards.greenhouse.io/chainguard/jobs/4728582006)** — Chainguard  
+<sub>Remote · gtm / mid · score 10</sub>  
+<sub>matches AWS; stretches into Kubernetes</sub>
 
-**15. [Staff Software Engineer, Native Mobile (iOS/Android)](https://www.coinbase.com/careers/positions/8314303?gh_jid=8314303)** — Coinbase  
-<sub>Remote · $218,025–$256,500 · swe / staff · score 13</sub>  
-<sub>matches CI/CD, LLMs; $218,025-$256,500</sub>
+**15. [AI Transformation Lead, Marketing](https://stripe.com/jobs/search?gh_jid=8499408)** — Stripe  
+<sub>Remote · gtm / mid · score 8</sub>  
+<sub>matches AI Agents</sub>
 
-**16. [Analyst Relations Manager](https://jobs.ashbyhq.com/cohere/9a0abb63-0d77-404c-b6f5-1a7dec9944f1)** — Cohere  
-<sub>Remote · $150,000–$210,000 · ops / mid · score 10</sub>  
-<sub>matches Machine Learning; $150,000-$210,000</sub>
+**16. [GPro Expansion Sales Manager](https://job-boards.greenhouse.io/gusto/jobs/8325629)** — Gusto  
+<sub>Remote · $144,500–$170,000 · gtm / mid · score 7</sub>  
+<sub>$144,500-$170,000</sub>
 
-**17. [Enterprise Account Executive, State and Local (PA/NJ)](https://databricks.com/company/careers/open-positions/job?gh_jid=8989061002)** — Databricks  
-<sub>Remote · $272,000–$374,000 · gtm / mid · score 7</sub>  
-<sub>$272,000-$374,000</sub>
+**17. [Partner Sales and Development Manager](https://jobs.ashbyhq.com/openai/86d99884-5e88-4a65-ae17-8ec10971b8a0)** — OpenAI  
+<sub>Remote · $347,000–$385,000 · gtm / mid · score 7</sub>  
+<sub>$347,000-$385,000</sub>
 
-**18. [Strategic Account Executive (Thailand Market)](https://careers.datadoghq.com/detail/8415483/?gh_jid=8415483)** — Datadog  
+**18. [Scaled Implementation Consultant, Canada](https://www.samsara.com/company/careers/roles/8498922?gh_jid=8498922)** — Samsara  
+<sub>Remote · $87,125–$102,500 · gtm / mid · score 7</sub>  
+<sub>$87,125-$102,500</sub>
+
+**19. [Technical Recruiter](https://www.samsara.com/company/careers/roles/8486458?gh_jid=8486458)** — Samsara  
+<sub>Remote · $86,275–$130,500 · gtm / mid · score 7</sub>  
+<sub>$86,275-$130,500</sub>
+
+**20. [Senior Observability Architect | Germany | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6295339004)** — Grafana Labs  
+<sub>Remote · other / senior · score 6</sub>  
+<sub>stretches into Kubernetes</sub>
+
+**21. [Senior Observability Architect | Netherlands | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6298260004)** — Grafana Labs  
+<sub>Remote · other / senior · score 6</sub>  
+<sub>stretches into Kubernetes</sub>
+
+**22. [Senior Observability Architect | UK | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6298285004)** — Grafana Labs  
+<sub>Remote · other / senior · score 6</sub>  
+<sub>stretches into Kubernetes</sub>
+
+**23. [Creator & Social Marketing Manager](https://careers.duolingo.com/jobs/8990927002?gh_jid=8990927002)** — Duolingo  
 <sub>Remote · gtm / mid · score 5</sub>  
 
-**19. [Recruiting Coordinator](https://www.samsara.com/company/careers/roles/8489312?gh_jid=8489312)** — Samsara  
+**24. [Sales Enablement Manager](https://www.fivetran.com/careers/job?gh_jid=8236646003)** — Fivetran  
 <sub>Remote · gtm / mid · score 5</sub>  
 
-**20. [Staff Technical Program Manager](https://www.coinbase.com/careers/positions/8497265?gh_jid=8497265)** — Coinbase  
-<sub>Remote · $176,305–$207,100 · product / staff · score 4</sub>  
-<sub>matches Machine Learning; $176,305-$207,100</sub>
+**25. [Enterprise Account Executive, Acquisition | Remote | Italy](https://job-boards.greenhouse.io/grafanalabs/jobs/6300025004)** — Grafana Labs  
+<sub>Remote · gtm / mid · score 5</sub>  
 
 ---
 <sub>Ranked by overlap with `config/profile.json`. Edit that file to change what surfaces here.</sub>
