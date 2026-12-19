@@ -1,103 +1,101 @@
-## 25 new roles worth a look — 2026-12-18
+## 25 new roles worth a look — 2026-12-19
 
-_Scored against 45 postings that appeared today._
+_Scored against 36 postings that appeared today._
 
-**1. [Intermediate Backend Engineer (Python), AI Platform: Evaluations](https://job-boards.greenhouse.io/gitlab/jobs/8973357002)** — GitLab  
-<sub>Remote · $115,200–$194,400 · swe / mid · score 31</sub>  
-<sub>matches AI Agents, AWS, Data Pipelines, LLMs, Python; stretches into Evals, Kubernetes; $115,200-$194,400</sub>
+**1. [Senior Specialist, Developer Marketing](https://jobs.ashbyhq.com/cohere/a93438a6-e299-4c39-b603-9143f283989f)** — Cohere  
+<sub>Remote · $115,000–$200,000 · swe / senior · score 24</sub>  
+<sub>matches AI Agents, Prompt Engineering, Python; stretches into TypeScript; $115,000-$200,000</sub>
 
-**2. [Software Engineer, Trust & Safety](https://job-boards.greenhouse.io/vercel/jobs/5788954004)** — Vercel  
-<sub>Remote · $208,000–$312,000 · swe / mid · score 28</sub>  
-<sub>matches AWS, LLMs, Prompt Engineering, Python; stretches into Evals, TypeScript; $208,000-$312,000</sub>
+**2. [Applied AI Delivery Lead (Spanish-Speaking) - US Remote](https://jobs.ashbyhq.com/openai/47664555-5e33-4232-803d-db45dc10e7d1)** — OpenAI  
+<sub>Remote · $234,000–$335,000 · ml-ai / mid · score 17</sub>  
+<sub>$234,000-$335,000</sub>
 
-**3. [Staff Backend Engineer (Python), AI Platform: Evaluations](https://job-boards.greenhouse.io/gitlab/jobs/8980011002)** — GitLab  
-<sub>Remote · $152,800–$259,200 · swe / staff · score 25</sub>  
-<sub>matches AI Agents, AWS, LLMs, Machine Learning, Python; stretches into Evals, Kubernetes; $152,800-$259,200</sub>
+**3. [Partner SE](https://job-boards.greenhouse.io/launchdarkly/jobs/8239249003)** — LaunchDarkly  
+<sub>Remote · $220,200–$302,720 · gtm / mid · score 13</sub>  
+<sub>matches AWS, CI/CD; $220,200-$302,720</sub>
 
-**4. [Senior Applied Scientist](https://www.samsara.com/company/careers/roles/8430045?gh_jid=8430045)** — Samsara  
-<sub>Remote · $143,990–$242,000 · ml-ai / senior · score 20</sub>  
-<sub>matches Machine Learning; $143,990-$242,000</sub>
+**4. [Support Associate](https://jobs.ashbyhq.com/supabase/14a394e1-2325-4a8d-9506-e109ed8d0902)** — Supabase  
+<sub>Remote · other / entry · score 12</sub>  
+<sub>matches Python, SQL; stretches into TypeScript</sub>
 
-**5. [Senior Applied Scientist](https://www.samsara.com/company/careers/roles/8498750?gh_jid=8498750)** — Samsara  
-<sub>Remote · $138,550–$179,300 · ml-ai / senior · score 20</sub>  
-<sub>matches Machine Learning; $138,550-$179,300</sub>
+**5. [Senior Technical Success Manager](https://www.alloy.com/about/jobs/detail?gh_jid=8993544002&gh_jid=8993544002)** — Alloy  
+<sub>Remote · $140,000–$175,000 · other / senior · score 12</sub>  
+<sub>matches SQL; stretches into TypeScript; $140,000-$175,000</sub>
 
-**6. [Lead, Competitive Intelligence Specialist](https://www.fivetran.com/careers/job?gh_jid=8238195003)** — Fivetran  
-<sub>Remote · gtm / mid · score 17</sub>  
-<sub>matches AWS, Data Pipelines, Python, SQL</sub>
+**6. [Senior Business Engineer - Ads](https://job-boards.greenhouse.io/reddit/jobs/8501777)** — Reddit  
+<sub>Remote · $180,200–$252,300 · other / senior · score 12</sub>  
+<sub>matches Python; stretches into TypeScript; $180,200-$252,300</sub>
 
-**7. [OT Security Engineer, Physical Security and Building Systems](https://job-boards.greenhouse.io/anthropic/jobs/5513121008)** — Anthropic  
-<sub>Remote · $320,000–$405,000 · infra / mid · score 16</sub>  
-<sub>matches AI Agents; $320,000-$405,000</sub>
+**7. [Commissioning Lead - Data Centers](https://jobs.ashbyhq.com/Lambda/18ebb331-7f51-4711-a491-42eb15862e4c)** — Lambda  
+<sub>Remote · $189,000–$252,000 · other / mid · score 11</sub>  
+<sub>$189,000-$252,000</sub>
 
-**8. [Senior Product Manager - Order Quality](https://instacart.careers/job/?gh_jid=8499296)** — Instacart  
-<sub>Remote · $194,000–$204,500 · product / senior · score 13</sub>  
-<sub>matches Machine Learning, SQL; $194,000-$204,500</sub>
+**8. [Data Center Mechanical SME- Operations](https://jobs.ashbyhq.com/Lambda/b9f8ecef-5877-48a0-8e9b-fd8c7d65800b)** — Lambda  
+<sub>Remote · $189,000–$252,000 · ops / mid · score 11</sub>  
+<sub>$189,000-$252,000</sub>
 
-**9. [Senior Product Manager - Order Quality](https://instacart.careers/job/?gh_jid=8499294)** — Instacart  
-<sub>Remote · $221,000–$233,000 · product / senior · score 13</sub>  
-<sub>matches Machine Learning, SQL; $221,000-$233,000</sub>
+**9. [Support Manager](https://jobs.ashbyhq.com/supabase/1775ca5d-5357-4ceb-bf76-7158f3d82dfe)** — Supabase  
+<sub>Remote · other / mid · score 11</sub>  
+<sub>matches AI Agents, SQL</sub>
 
-**10. [Majors Account Executive, DACH](https://job-boards.greenhouse.io/vercel/jobs/5848322004)** — Vercel  
-<sub>Remote · gtm / mid · score 11</sub>  
-<sub>matches AWS, Machine Learning</sub>
+**10. [AMER: Senior Analyst Relations Manager](https://job-boards.greenhouse.io/algolia/jobs/6288671004)** — Algolia  
+<sub>Remote · $132,000–$181,500 · gtm / senior · score 10</sub>  
+<sub>matches AI Agents; $132,000-$181,500</sub>
 
-**11. [Solutions Architect - PubSec](https://job-boards.greenhouse.io/gitlab/jobs/8988862002)** — GitLab  
-<sub>Remote · $113,400–$191,700 · gtm / mid · score 10</sub>  
-<sub>matches CI/CD; $113,400-$191,700</sub>
+**11. [Product Marketing Manager](https://job-boards.greenhouse.io/algolia/jobs/6265694004)** — Algolia  
+<sub>Remote · $119,000–$171,500 · gtm / mid · score 10</sub>  
+<sub>matches AI Agents; $119,000-$171,500</sub>
 
-**12. [Enterprise Account Executive - Benelux](https://job-boards.greenhouse.io/chainguard/jobs/4709480006)** — Chainguard  
-<sub>Remote · gtm / mid · score 10</sub>  
-<sub>matches AWS; stretches into Kubernetes</sub>
+**12. [Enterprise Account Executive](https://jobs.ashbyhq.com/benchling/15ef8afe-693c-4c6e-87ec-a6218c5b1144)** — Benchling  
+<sub>Remote · $140,000–$200,000 · gtm / mid · score 10</sub>  
+<sub>matches AWS; $140,000-$200,000</sub>
 
-**13. [Enterprise Sales Engineer](https://job-boards.greenhouse.io/chainguard/jobs/4736445006)** — Chainguard  
-<sub>Remote · gtm / mid · score 10</sub>  
-<sub>matches AWS; stretches into Kubernetes</sub>
+**13. [Adversary Emulation Manager](https://job-boards.greenhouse.io/chainguard/jobs/4737502006)** — Chainguard  
+<sub>Remote · $205,000–$231,000 · other / mid · score 10</sub>  
+<sub>matches AI Agents; $205,000-$231,000</sub>
 
-**14. [Enterprise Sales Engineer - Central](https://job-boards.greenhouse.io/chainguard/jobs/4728582006)** — Chainguard  
-<sub>Remote · gtm / mid · score 10</sub>  
-<sub>matches AWS; stretches into Kubernetes</sub>
+**14. [Senior Account Executive, US Federal Defense and Intelligence](https://jobs.ashbyhq.com/cohere/72a20be2-ca94-4b48-9c5a-23d4046dd6fb)** — Cohere  
+<sub>Remote · $230,000–$430,000 · gtm / senior · score 10</sub>  
+<sub>matches Machine Learning; $230,000-$430,000</sub>
 
-**15. [AI Transformation Lead, Marketing](https://stripe.com/jobs/search?gh_jid=8499408)** — Stripe  
+**15. [Ecosystem Sales Manager - Benelux](https://job-boards.greenhouse.io/gitlab/jobs/8992489002)** — GitLab  
 <sub>Remote · gtm / mid · score 8</sub>  
-<sub>matches AI Agents</sub>
+<sub>matches AWS</sub>
 
-**16. [GPro Expansion Sales Manager](https://job-boards.greenhouse.io/gusto/jobs/8325629)** — Gusto  
-<sub>Remote · $144,500–$170,000 · gtm / mid · score 7</sub>  
-<sub>$144,500-$170,000</sub>
+**16. [Solutions Architect - ESP](https://job-boards.greenhouse.io/gitlab/jobs/8992216002)** — GitLab  
+<sub>Remote · gtm / mid · score 8</sub>  
+<sub>matches CI/CD</sub>
 
-**17. [Partner Sales and Development Manager](https://jobs.ashbyhq.com/openai/86d99884-5e88-4a65-ae17-8ec10971b8a0)** — OpenAI  
-<sub>Remote · $347,000–$385,000 · gtm / mid · score 7</sub>  
-<sub>$347,000-$385,000</sub>
+**17. [People Operations Associate Generalist](https://www.coinbase.com/careers/positions/8501912?gh_jid=8501912)** — Coinbase  
+<sub>Remote · $87,550–$103,000 · ops / entry · score 7</sub>  
+<sub>$87,550-$103,000</sub>
 
-**18. [Scaled Implementation Consultant, Canada](https://www.samsara.com/company/careers/roles/8498922?gh_jid=8498922)** — Samsara  
-<sub>Remote · $87,125–$102,500 · gtm / mid · score 7</sub>  
-<sub>$87,125-$102,500</sub>
+**18. [IT Helpdesk Specialist II](https://www.pinterestcareers.com/jobs/?gh_jid=8495523)** — Pinterest  
+<sub>Remote · $77,441–$159,436 · other / mid · score 7</sub>  
+<sub>$77,441-$159,436</sub>
 
-**19. [Technical Recruiter](https://www.samsara.com/company/careers/roles/8486458?gh_jid=8486458)** — Samsara  
-<sub>Remote · $86,275–$130,500 · gtm / mid · score 7</sub>  
-<sub>$86,275-$130,500</sub>
+**19. [Senior Partner Services Manager](https://www.samsara.com/company/careers/roles/7996946?gh_jid=7996946)** — Samsara  
+<sub>Remote · $89,547–$150,500 · gtm / senior · score 7</sub>  
+<sub>$89,547-$150,500</sub>
 
-**20. [Senior Observability Architect | Germany | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6295339004)** — Grafana Labs  
-<sub>Remote · other / senior · score 6</sub>  
-<sub>stretches into Kubernetes</sub>
+**20. [Air Force Enterprise Account Executive](https://jobs.ashbyhq.com/skydio/8026a62e-1732-4d95-a1df-5b36c5376d5f)** — Skydio  
+<sub>Remote · $112,000–$150,000 · gtm / mid · score 7</sub>  
+<sub>$112,000-$150,000</sub>
 
-**21. [Senior Observability Architect | Netherlands | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6298260004)** — Grafana Labs  
-<sub>Remote · other / senior · score 6</sub>  
-<sub>stretches into Kubernetes</sub>
+**21. [Financial Reporting Manager](https://jobs.ashbyhq.com/cohere/b35ec8ab-e397-464a-871d-5229c1d0e107)** — Cohere  
+<sub>Remote · ops / mid · score 5</sub>  
 
-**22. [Senior Observability Architect | UK | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6298285004)** — Grafana Labs  
-<sub>Remote · other / senior · score 6</sub>  
-<sub>stretches into Kubernetes</sub>
-
-**23. [Creator & Social Marketing Manager](https://careers.duolingo.com/jobs/8990927002?gh_jid=8990927002)** — Duolingo  
+**22. [Community & Belonging Partner](https://job-boards.greenhouse.io/gitlab/jobs/8974387002)** — GitLab  
 <sub>Remote · gtm / mid · score 5</sub>  
 
-**24. [Sales Enablement Manager](https://www.fivetran.com/careers/job?gh_jid=8236646003)** — Fivetran  
+**23. [Community & Belonging Partner](https://job-boards.greenhouse.io/gitlab/jobs/8974434002)** — GitLab  
 <sub>Remote · gtm / mid · score 5</sub>  
 
-**25. [Enterprise Account Executive, Acquisition | Remote | Italy](https://job-boards.greenhouse.io/grafanalabs/jobs/6300025004)** — Grafana Labs  
+**24. [Community & Belonging Partner](https://job-boards.greenhouse.io/gitlab/jobs/8976375002)** — GitLab  
 <sub>Remote · gtm / mid · score 5</sub>  
+
+**25. [Renewals Manager - Benelux](https://job-boards.greenhouse.io/gitlab/jobs/8992239002)** — GitLab  
+<sub>Remote · other / mid · score 5</sub>  
 
 ---
 <sub>Ranked by overlap with `config/profile.json`. Edit that file to change what surfaces here.</sub>

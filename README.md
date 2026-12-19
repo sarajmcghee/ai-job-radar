@@ -2,15 +2,15 @@
 
 > Daily snapshot of what AI and tech companies are hiring for in remote roles, built from public job-board APIs. Updated every morning by GitHub Actions.
 
-**2026-12-18** — tracking **2,554 open remote roles** across **85 companies** (677 of them engineering roles). 1,483 postings disclose pay. **45 appeared today.**
+**2026-12-19** — tracking **2,529 open remote roles** across **85 companies** (659 of them engineering roles). 1,471 postings disclose pay. **36 appeared today.**
 
-<sub>Remote-only: 13,990 postings were collected across all locations and 18.3% of them were remote. Set `remote_only` to false in `config/settings.json` to track every location.</sub>
+<sub>Remote-only: 13,991 postings were collected across all locations and 18.1% of them were remote. Set `remote_only` to false in `config/settings.json` to track every location.</sub>
 
 ---
 
 ## Most-requested skills in remote engineering roles
 
-Share of the 677 remote engineering postings that mention each skill.
+Share of the 659 remote engineering postings that mention each skill.
 
 ![Top skills](docs/charts/top-skills.svg)
 
@@ -18,63 +18,63 @@ Share of the 677 remote engineering postings that mention each skill.
 
 | # | Skill | Category | Postings | Share |
 |---:|---|---|---:|---:|
-| 1 | Python | Languages | 304 | 44.9% |
-| 2 | Observability | Practices | 228 | 33.7% |
-| 3 | Machine Learning | ML Fundamentals | 213 | 31.5% |
-| 4 | AI Agents | LLM & GenAI | 205 | 30.3% |
-| 5 | Kubernetes | Infra & Cloud | 204 | 30.1% |
-| 6 | Go | Languages | 204 | 30.1% |
-| 7 | LLMs | LLM & GenAI | 201 | 29.7% |
-| 8 | Distributed Systems | Practices | 195 | 28.8% |
-| 9 | AWS | Infra & Cloud | 167 | 24.7% |
-| 10 | CI/CD | Practices | 129 | 19.1% |
-| 11 | Statistics | ML Fundamentals | 127 | 18.8% |
-| 12 | TypeScript | Languages | 126 | 18.6% |
-| 13 | GCP | Infra & Cloud | 110 | 16.2% |
-| 14 | Terraform | Infra & Cloud | 100 | 14.8% |
-| 15 | SQL | Languages | 98 | 14.5% |
-| 16 | Data Pipelines | Data Engineering | 89 | 13.1% |
-| 17 | Java | Languages | 78 | 11.5% |
-| 18 | React | Frameworks & Libraries | 77 | 11.4% |
-| 19 | Airflow | Data Engineering | 62 | 9.2% |
-| 20 | Evals | LLM & GenAI | 61 | 9.0% |
-| 21 | Rust | Languages | 60 | 8.9% |
-| 22 | Snowflake / BigQuery | Data Engineering | 60 | 8.9% |
-| 23 | Kafka | Data Engineering | 53 | 7.8% |
-| 24 | Security | Practices | 53 | 7.8% |
-| 25 | Spark | Data Engineering | 52 | 7.7% |
-| 26 | PyTorch | Frameworks & Libraries | 48 | 7.1% |
-| 27 | MCP | LLM & GenAI | 43 | 6.4% |
-| 28 | Linux | Infra & Cloud | 42 | 6.2% |
-| 29 | Azure | Infra & Cloud | 42 | 6.2% |
-| 30 | AI Safety | LLM & GenAI | 41 | 6.1% |
-| 31 | Docker | Infra & Cloud | 41 | 6.1% |
-| 32 | Fine-tuning | LLM & GenAI | 39 | 5.8% |
-| 33 | Recommender Systems | ML Fundamentals | 37 | 5.5% |
-| 34 | Multimodal | LLM & GenAI | 35 | 5.2% |
-| 35 | Databricks | Data Engineering | 33 | 4.9% |
-| 36 | MLOps | Practices | 30 | 4.4% |
-| 37 | GPU Clusters | Infra & Cloud | 30 | 4.4% |
-| 38 | dbt | Data Engineering | 28 | 4.1% |
-| 39 | RAG | LLM & GenAI | 27 | 4.0% |
-| 40 | Embeddings | LLM & GenAI | 27 | 4.0% |
+| 1 | Python | Languages | 294 | 44.6% |
+| 2 | Machine Learning | ML Fundamentals | 210 | 31.9% |
+| 3 | Observability | Practices | 210 | 31.9% |
+| 4 | Kubernetes | Infra & Cloud | 200 | 30.3% |
+| 5 | AI Agents | LLM & GenAI | 198 | 30.0% |
+| 6 | Go | Languages | 198 | 30.0% |
+| 7 | LLMs | LLM & GenAI | 193 | 29.3% |
+| 8 | Distributed Systems | Practices | 188 | 28.5% |
+| 9 | AWS | Infra & Cloud | 165 | 25.0% |
+| 10 | TypeScript | Languages | 124 | 18.8% |
+| 11 | Statistics | ML Fundamentals | 123 | 18.7% |
+| 12 | CI/CD | Practices | 121 | 18.4% |
+| 13 | GCP | Infra & Cloud | 108 | 16.4% |
+| 14 | SQL | Languages | 98 | 14.9% |
+| 15 | Terraform | Infra & Cloud | 98 | 14.9% |
+| 16 | Data Pipelines | Data Engineering | 89 | 13.5% |
+| 17 | Java | Languages | 77 | 11.7% |
+| 18 | React | Frameworks & Libraries | 75 | 11.4% |
+| 19 | Airflow | Data Engineering | 61 | 9.3% |
+| 20 | Evals | LLM & GenAI | 61 | 9.3% |
+| 21 | Rust | Languages | 60 | 9.1% |
+| 22 | Snowflake / BigQuery | Data Engineering | 59 | 9.0% |
+| 23 | Kafka | Data Engineering | 53 | 8.0% |
+| 24 | Spark | Data Engineering | 52 | 7.9% |
+| 25 | Security | Practices | 51 | 7.7% |
+| 26 | Docker | Infra & Cloud | 46 | 7.0% |
+| 27 | Azure | Infra & Cloud | 45 | 6.8% |
+| 28 | AI Safety | LLM & GenAI | 41 | 6.2% |
+| 29 | Linux | Infra & Cloud | 41 | 6.2% |
+| 30 | PyTorch | Frameworks & Libraries | 41 | 6.2% |
+| 31 | MCP | LLM & GenAI | 41 | 6.2% |
+| 32 | Recommender Systems | ML Fundamentals | 37 | 5.6% |
+| 33 | Multimodal | LLM & GenAI | 35 | 5.3% |
+| 34 | Databricks | Data Engineering | 33 | 5.0% |
+| 35 | Fine-tuning | LLM & GenAI | 32 | 4.9% |
+| 36 | Prompt Engineering | LLM & GenAI | 31 | 4.7% |
+| 37 | MLOps | Practices | 30 | 4.6% |
+| 38 | dbt | Data Engineering | 28 | 4.2% |
+| 39 | RAG | LLM & GenAI | 27 | 4.1% |
+| 40 | Deep Learning | ML Fundamentals | 24 | 3.6% |
 
 </details>
 
 ## Movers
 
-Change in share of postings since 2026-12-11, in percentage points.
+Change in share of postings since 2026-12-12, in percentage points.
 
 | Rising | Δ pp | | Falling | Δ pp |
 |---|---:|---|---|---:|
-| Fine-tuning | +0.97 | | Distributed Systems | -0.71 |
-| AI Agents | +0.83 | | Go | -0.63 |
-| PyTorch | +0.58 | | Terraform | -0.60 |
-| Machine Learning | +0.51 | | AWS | -0.54 |
-| Evals | +0.37 | | Spark | -0.52 |
-| Multimodal | +0.30 | | Azure | -0.52 |
-| Reinforcement Learning | +0.29 | | GCP | -0.48 |
-| Computer Vision | +0.22 | | Linux | -0.42 |
+| Fine-tuning | +0.64 | | Distributed Systems | -0.88 |
+| AI Agents | +0.62 | | Go | -0.77 |
+| Evals | +0.35 | | Terraform | -0.73 |
+| Computer Vision | +0.34 | | Observability | -0.73 |
+| Multimodal | +0.32 | | GCP | -0.66 |
+| Machine Learning | +0.25 | | Azure | -0.56 |
+| PyTorch | +0.24 | | Python | -0.47 |
+| RAG | +0.17 | | Databricks | -0.47 |
 
 ![Skill trends](docs/charts/trends.svg)
 
@@ -84,19 +84,19 @@ Change in share of postings since 2026-12-11, in percentage points.
 
 | Role family | Postings | Share |
 |---|---:|---:|
-| gtm | 1,078 | 42.2% |
-| other | 372 | 14.6% |
-| swe | 342 | 13.4% |
-| ops | 232 | 9.1% |
-| product | 195 | 7.6% |
-| infra | 165 | 6.5% |
-| ml-ai | 88 | 3.4% |
+| gtm | 1,073 | 42.4% |
+| other | 375 | 14.8% |
+| swe | 332 | 13.1% |
+| ops | 235 | 9.3% |
+| product | 187 | 7.4% |
+| infra | 159 | 6.3% |
+| ml-ai | 86 | 3.4% |
 | data | 50 | 2.0% |
 | research | 32 | 1.3% |
 
 ## Disclosed pay, remote engineering roles
 
-447 of 677 engineering postings (66%) publish a salary range. Figures are the midpoint of the posted band.
+438 of 659 engineering postings (66%) publish a salary range. Figures are the midpoint of the posted band.
 
 | Percentile | Midpoint |
 |---|---:|
@@ -159,4 +159,4 @@ python src/probe_slugs.py candidates.txt > config/companies.json
 - Remote status comes from each board's own field where one exists and from the posted location otherwise. Ashby's `isRemote` is ignored because boards set it true on hybrid onsite roles; its `workplaceType` is used instead.
 
 
-<sub>Generated 2026-12-18T14:40:20+00:00 · 10 board(s) unreachable this run</sub>
+<sub>Generated 2026-12-19T13:51:26+00:00 · 10 board(s) unreachable this run</sub>
