@@ -2,9 +2,9 @@
 
 > Daily snapshot of what AI and tech companies are hiring for in remote roles, built from public job-board APIs. Updated every morning by GitHub Actions.
 
-**2026-12-19** — tracking **2,529 open remote roles** across **85 companies** (659 of them engineering roles). 1,471 postings disclose pay. **36 appeared today.**
+**2026-12-20** — tracking **2,519 open remote roles** across **85 companies** (659 of them engineering roles). 1,468 postings disclose pay. **0 appeared today.**
 
-<sub>Remote-only: 13,991 postings were collected across all locations and 18.1% of them were remote. Set `remote_only` to false in `config/settings.json` to track every location.</sub>
+<sub>Remote-only: 13,979 postings were collected across all locations and 18.0% of them were remote. Set `remote_only` to false in `config/settings.json` to track every location.</sub>
 
 ---
 
@@ -63,18 +63,18 @@ Share of the 659 remote engineering postings that mention each skill.
 
 ## Movers
 
-Change in share of postings since 2026-12-12, in percentage points.
+Change in share of postings since 2026-12-13, in percentage points.
 
 | Rising | Δ pp | | Falling | Δ pp |
 |---|---:|---|---|---:|
-| Fine-tuning | +0.64 | | Distributed Systems | -0.88 |
-| AI Agents | +0.62 | | Go | -0.77 |
-| Evals | +0.35 | | Terraform | -0.73 |
-| Computer Vision | +0.34 | | Observability | -0.73 |
-| Multimodal | +0.32 | | GCP | -0.66 |
-| Machine Learning | +0.25 | | Azure | -0.56 |
-| PyTorch | +0.24 | | Python | -0.47 |
-| RAG | +0.17 | | Databricks | -0.47 |
+| Fine-tuning | +0.64 | | Observability | -0.91 |
+| Evals | +0.37 | | Distributed Systems | -0.77 |
+| AI Agents | +0.36 | | Terraform | -0.63 |
+| Computer Vision | +0.35 | | Go | -0.54 |
+| Multimodal | +0.33 | | Azure | -0.46 |
+| Machine Learning | +0.32 | | Databricks | -0.45 |
+| PyTorch | +0.25 | | Spark | -0.42 |
+| Kubernetes | +0.23 | | GCP | -0.42 |
 
 ![Skill trends](docs/charts/trends.svg)
 
@@ -84,11 +84,11 @@ Change in share of postings since 2026-12-12, in percentage points.
 
 | Role family | Postings | Share |
 |---|---:|---:|
-| gtm | 1,073 | 42.4% |
-| other | 375 | 14.8% |
-| swe | 332 | 13.1% |
-| ops | 235 | 9.3% |
-| product | 187 | 7.4% |
+| gtm | 1,066 | 42.3% |
+| other | 374 | 14.8% |
+| swe | 332 | 13.2% |
+| ops | 234 | 9.3% |
+| product | 186 | 7.4% |
 | infra | 159 | 6.3% |
 | ml-ai | 86 | 3.4% |
 | data | 50 | 2.0% |
@@ -159,4 +159,4 @@ python src/probe_slugs.py candidates.txt > config/companies.json
 - Remote status comes from each board's own field where one exists and from the posted location otherwise. Ashby's `isRemote` is ignored because boards set it true on hybrid onsite roles; its `workplaceType` is used instead.
 
 
-<sub>Generated 2026-12-19T13:51:26+00:00 · 10 board(s) unreachable this run</sub>
+<sub>Generated 2026-12-20T14:04:53+00:00 · 10 board(s) unreachable this run</sub>
